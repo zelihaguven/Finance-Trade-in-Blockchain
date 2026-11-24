@@ -1,3 +1,5 @@
+> **This project moved to [business-ops-tools/Finance-Trade-in-Blockchain](https://github.com/zelihaguven/business-ops-tools/tree/main/Finance-Trade-in-Blockchain).** This repository is archived and read-only. New work happens in the new location, which keeps the full commit history.
+
 # Finance Trade in Blockchain - dAPP project
 
 ## Project Overview
